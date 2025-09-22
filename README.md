@@ -283,7 +283,7 @@ go run .
 
 ## License
 
-TODO
+[LICENSE](./LICENSE)
 
 ## Acknowledgments
 
