@@ -16,10 +16,10 @@ jobs:
     
     steps:
     - name: Check out code
-      uses: actions/checkout@v4
+      uses: actions/checkout@v4.4.0
 
     - name: Set up Go
-      uses: actions/setup-go@v4
+      uses: actions/setup-go@v4.3.0
       with:
         go-version: ${{ matrix.go-version }}
 
@@ -41,10 +41,10 @@ jobs:
     
     steps:
     - name: Check out code
-      uses: actions/checkout@v4
+      uses: actions/checkout@v4.4.0
 
     - name: Set up Go
-      uses: actions/setup-go@v4
+      uses: actions/setup-go@v4.3.0
       with:
         go-version: '1.24'
 
@@ -61,10 +61,10 @@ jobs:
     
     steps:
     - name: Check out code
-      uses: actions/checkout@v4
+      uses: actions/checkout@v4.4.0
 
     - name: Set up Go
-      uses: actions/setup-go@v4
+      uses: actions/setup-go@v4.3.0
       with:
         go-version: '1.24'
 
@@ -77,10 +77,10 @@ jobs:
     
     steps:
     - name: Check out code
-      uses: actions/checkout@v4
+      uses: actions/checkout@v4.4.0
 
     - name: Set up Go
-      uses: actions/setup-go@v4
+      uses: actions/setup-go@v4.3.0
       with:
         go-version: '1.24'
 
